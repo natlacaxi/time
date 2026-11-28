@@ -22,3 +22,4 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "Régénération des icônes"
           git push
+          
